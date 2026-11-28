@@ -1,6 +1,29 @@
-{"scanned_utc":"2026-11-28T12:07:00Z","debated":[],"skipped":[
-{"symbol":"WLFI","market":"crypto","direction":"SHORT","reason":"Shorting crypto is switched off in your settings, and the optimizer also found no workable plan."},
-{"symbol":"BTC","market":"crypto","direction":"SHORT","reason":"Shorting crypto is switched off in your settings, and the optimizer also found no workable plan."},
-{"symbol":"ETH","market":"crypto","direction":"SHORT","reason":"Shorting crypto is switched off in your settings, and the optimizer also found no workable plan."},
-{"symbol":"USD/JPY","market":"forex","direction":"LONG","reason":"Queued retake, but the forex market is closed for the weekend; it stays in the queue."}],
-"markets_open":["crypto"],"health":"DEGRADED","budget_left":8}
+{
+ "scanned_utc": "2026-11-28T18:06:00Z",
+ "debated": [],
+ "skipped": [
+  {
+   "symbol": "WLFI",
+   "market": "crypto",
+   "direction": "SHORT",
+   "reason": "Shorting crypto is not allowed by your settings (allow_short.crypto = false)."
+  },
+  {
+   "symbol": "ETH",
+   "market": "crypto",
+   "direction": "SHORT",
+   "reason": "Shorting crypto is not allowed by your settings (allow_short.crypto = false)."
+  },
+  {
+   "symbol": "BTC",
+   "market": "crypto",
+   "direction": "SHORT",
+   "reason": "Shorting crypto is not allowed by your settings (allow_short.crypto = false)."
+  }
+ ],
+ "markets_open": [
+  "crypto"
+ ],
+ "health": "DEGRADED",
+ "budget_left": 8
+}
