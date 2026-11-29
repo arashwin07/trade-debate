@@ -1,5 +1,35 @@
-{"scanned_utc":"2026-11-29T00:06:00Z","debated":[],"skipped":[
-{"symbol":"WLFI","market":"crypto","direction":"SHORT","reason":"Shorting crypto is not allowed by your settings (spot-only CoinDCX)."},
-{"symbol":"BTC","market":"crypto","direction":"SHORT","reason":"Shorting crypto is not allowed by your settings (spot-only CoinDCX)."},
-{"symbol":"ETH","market":"crypto","direction":"SHORT","reason":"Shorting crypto is not allowed by your settings (spot-only CoinDCX)."}],
-"markets_open":["crypto"],"health":"DEGRADED","budget_left":8}
+{
+  "scanned_utc": "2026-11-29T06:06:45Z",
+  "debated": [],
+  "skipped": [
+    {
+      "symbol": "WLFI",
+      "market": "crypto",
+      "direction": "SHORT",
+      "reason": "Shorting crypto is switched off in your settings, so a short would be blocked anyway."
+    },
+    {
+      "symbol": "BTC",
+      "market": "crypto",
+      "direction": "SHORT",
+      "reason": "Shorting crypto is switched off in your settings, so a short would be blocked anyway."
+    },
+    {
+      "symbol": "ETH",
+      "market": "crypto",
+      "direction": "SHORT",
+      "reason": "Shorting crypto is switched off in your settings, so a short would be blocked anyway."
+    },
+    {
+      "symbol": "USD/JPY",
+      "market": "forex",
+      "direction": "LONG",
+      "reason": "Queued retake waits: the forex market is closed for the weekend."
+    }
+  ],
+  "markets_open": [
+    "crypto"
+  ],
+  "health": "DEGRADED",
+  "budget_left": 8
+}

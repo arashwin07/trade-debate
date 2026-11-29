@@ -1,5 +1,5 @@
 {
-  "scanned_utc": "2026-11-29T00:05:50Z",
+  "scanned_utc": "2026-11-29T06:05:44Z",
   "open_markets": [
     "crypto"
   ],
@@ -8,25 +8,25 @@
     {
       "symbol": "WLFI",
       "market": "crypto",
-      "change_pct": -53.11,
-      "score": 66.413,
-      "why": "-53.11% in 24h on $156M Binance volume",
+      "change_pct": -6.08,
+      "score": 7.183,
+      "why": "-6.08% in 24h on $104M Binance volume",
       "direction": "SHORT"
     },
     {
       "symbol": "BTC",
       "market": "crypto",
-      "change_pct": -1.1,
-      "score": 1.734,
-      "why": "-1.10% in 24h on $564M Binance volume",
+      "change_pct": -0.21,
+      "score": 0.329,
+      "why": "-0.21% in 24h on $524M Binance volume",
       "direction": "SHORT"
     },
     {
       "symbol": "ETH",
       "market": "crypto",
-      "change_pct": -1.08,
-      "score": 1.518,
-      "why": "-1.08% in 24h on $305M Binance volume",
+      "change_pct": -0.16,
+      "score": 0.219,
+      "why": "-0.16% in 24h on $267M Binance volume",
       "direction": "SHORT"
     }
   ],
@@ -34,25 +34,25 @@
     {
       "symbol": "WLFI",
       "market": "crypto",
-      "change_pct": -53.11,
-      "score": 66.413,
-      "why": "-53.11% in 24h on $156M Binance volume",
+      "change_pct": -6.08,
+      "score": 7.183,
+      "why": "-6.08% in 24h on $104M Binance volume",
       "direction": "SHORT"
     },
     {
       "symbol": "BTC",
       "market": "crypto",
-      "change_pct": -1.1,
-      "score": 1.734,
-      "why": "-1.10% in 24h on $564M Binance volume",
+      "change_pct": -0.21,
+      "score": 0.329,
+      "why": "-0.21% in 24h on $524M Binance volume",
       "direction": "SHORT"
     },
     {
       "symbol": "ETH",
       "market": "crypto",
-      "change_pct": -1.08,
-      "score": 1.518,
-      "why": "-1.08% in 24h on $305M Binance volume",
+      "change_pct": -0.16,
+      "score": 0.219,
+      "why": "-0.16% in 24h on $267M Binance volume",
       "direction": "SHORT"
     }
   ]
