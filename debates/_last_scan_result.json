@@ -1,29 +1,5 @@
-{
- "scanned_utc": "2026-11-28T18:06:00Z",
- "debated": [],
- "skipped": [
-  {
-   "symbol": "WLFI",
-   "market": "crypto",
-   "direction": "SHORT",
-   "reason": "Shorting crypto is not allowed by your settings (allow_short.crypto = false)."
-  },
-  {
-   "symbol": "ETH",
-   "market": "crypto",
-   "direction": "SHORT",
-   "reason": "Shorting crypto is not allowed by your settings (allow_short.crypto = false)."
-  },
-  {
-   "symbol": "BTC",
-   "market": "crypto",
-   "direction": "SHORT",
-   "reason": "Shorting crypto is not allowed by your settings (allow_short.crypto = false)."
-  }
- ],
- "markets_open": [
-  "crypto"
- ],
- "health": "DEGRADED",
- "budget_left": 8
-}
+{"scanned_utc":"2026-11-29T00:06:00Z","debated":[],"skipped":[
+{"symbol":"WLFI","market":"crypto","direction":"SHORT","reason":"Shorting crypto is not allowed by your settings (spot-only CoinDCX)."},
+{"symbol":"BTC","market":"crypto","direction":"SHORT","reason":"Shorting crypto is not allowed by your settings (spot-only CoinDCX)."},
+{"symbol":"ETH","market":"crypto","direction":"SHORT","reason":"Shorting crypto is not allowed by your settings (spot-only CoinDCX)."}],
+"markets_open":["crypto"],"health":"DEGRADED","budget_left":8}

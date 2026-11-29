@@ -1,5 +1,5 @@
 {
-  "scanned_utc": "2026-11-28T18:05:24Z",
+  "scanned_utc": "2026-11-29T00:05:50Z",
   "open_markets": [
     "crypto"
   ],
@@ -8,25 +8,25 @@
     {
       "symbol": "WLFI",
       "market": "crypto",
-      "change_pct": -57.52,
-      "score": 71.865,
-      "why": "-57.52% in 24h on $155M Binance volume",
-      "direction": "SHORT"
-    },
-    {
-      "symbol": "ETH",
-      "market": "crypto",
-      "change_pct": -1.46,
-      "score": 2.09,
-      "why": "-1.46% in 24h on $338M Binance volume",
+      "change_pct": -53.11,
+      "score": 66.413,
+      "why": "-53.11% in 24h on $156M Binance volume",
       "direction": "SHORT"
     },
     {
       "symbol": "BTC",
       "market": "crypto",
-      "change_pct": -0.74,
-      "score": 1.184,
-      "why": "-0.74% in 24h on $593M Binance volume",
+      "change_pct": -1.1,
+      "score": 1.734,
+      "why": "-1.10% in 24h on $564M Binance volume",
+      "direction": "SHORT"
+    },
+    {
+      "symbol": "ETH",
+      "market": "crypto",
+      "change_pct": -1.08,
+      "score": 1.518,
+      "why": "-1.08% in 24h on $305M Binance volume",
       "direction": "SHORT"
     }
   ],
@@ -34,25 +34,25 @@
     {
       "symbol": "WLFI",
       "market": "crypto",
-      "change_pct": -57.52,
-      "score": 71.865,
-      "why": "-57.52% in 24h on $155M Binance volume",
-      "direction": "SHORT"
-    },
-    {
-      "symbol": "ETH",
-      "market": "crypto",
-      "change_pct": -1.46,
-      "score": 2.09,
-      "why": "-1.46% in 24h on $338M Binance volume",
+      "change_pct": -53.11,
+      "score": 66.413,
+      "why": "-53.11% in 24h on $156M Binance volume",
       "direction": "SHORT"
     },
     {
       "symbol": "BTC",
       "market": "crypto",
-      "change_pct": -0.74,
-      "score": 1.184,
-      "why": "-0.74% in 24h on $593M Binance volume",
+      "change_pct": -1.1,
+      "score": 1.734,
+      "why": "-1.10% in 24h on $564M Binance volume",
+      "direction": "SHORT"
+    },
+    {
+      "symbol": "ETH",
+      "market": "crypto",
+      "change_pct": -1.08,
+      "score": 1.518,
+      "why": "-1.08% in 24h on $305M Binance volume",
       "direction": "SHORT"
     }
   ]
